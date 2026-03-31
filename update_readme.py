@@ -1,0 +1,1 @@
+import sys; content = open('README.md', 'r', encoding='utf-8').read(); content = content.replace('欢迎来到 **HyCF-TFM', '## 项目简介\n欢迎来到 **HyCF-TFM'); open('README.md', 'w', encoding='utf-8').write(content)

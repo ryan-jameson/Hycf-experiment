@@ -1,0 +1,11 @@
+torch>=2.0.0
+torchvision
+transformers
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+wfdb
+tqdm
+Pillow
